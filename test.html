@@ -1,0 +1,885 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gemrica Cleaning Services | Professional Cleaning in Nairobi</title>
+    <meta name="description" content="Professional Cleaning & Fumigation Services in Nairobi. Sofa, Mattress, Carpet, Car Interior, Post-Construction Cleaning & Fumigation.">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            50: '#eff6ff',
+                            100: '#dbeafe',
+                            500: '#3b82f6',
+                            600: '#2563eb',
+                            700: '#1d4ed8',
+                            800: '#1e40af',
+                            900: '#1e3a8a',
+                            950: '#172554',
+                        },
+                        accent: {
+                            400: '#34d399',
+                            500: '#10b981',
+                            600: '#059669',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .hero-pattern {
+            background-image: radial-gradient(circle at 2px 2px, rgba(255,255,255,0.15) 1px, transparent 0);
+            background-size: 40px 40px;
+        }
+
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+        }
+
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.15);
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+            transition: all 0.3s ease;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px -10px rgba(37, 99, 235, 0.5);
+        }
+
+        .btn-whatsapp {
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            transition: all 0.3s ease;
+        }
+
+        .btn-whatsapp:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px -10px rgba(16, 185, 129, 0.5);
+        }
+
+        .floating {
+            animation: floating 3s ease-in-out infinite;
+        }
+
+        @keyframes floating {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .service-icon {
+            transition: all 0.3s ease;
+        }
+
+        .service-card:hover .service-icon {
+            transform: scale(1.1) rotate(5deg);
+        }
+    </style>
+<base target="_blank">
+</head>
+<body class="font-sans text-gray-800 antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-effect border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center">
+                    <div class="flex items-center gap-3">
+                        <img src="https://kimi-web-img.moonshot.cn/img/www.shutterstock.com/957176c213efb340b0a2bf642fba7b2f30da79f0.jpg" 
+                             alt="Gemrica Cleaning Services Logo" 
+                             class="h-12 w-auto object-contain">
+                        <span class="font-display text-2xl font-bold text-primary-950">Gemrica</span>
+                    </div>
+                </div>
+
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#services" class="text-gray-600 hover:text-primary-600 font-medium transition-colors">Services</a>
+                    <a href="#why-us" class="text-gray-600 hover:text-primary-600 font-medium transition-colors">Why Us</a>
+                    <a href="#areas" class="text-gray-600 hover:text-primary-600 font-medium transition-colors">Areas</a>
+                    <a href="#contact" class="btn-primary text-white px-6 py-3 rounded-full font-semibold">Get Quote</a>
+                </div>
+
+                <button class="md:hidden p-2" onclick="toggleMobileMenu()">
+                    <i data-lucide="menu" class="w-6 h-6 text-gray-700"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100">
+            <div class="px-4 py-4 space-y-2">
+                <a href="#services" class="block py-2 text-gray-600 font-medium">Services</a>
+                <a href="#why-us" class="block py-2 text-gray-600 font-medium">Why Us</a>
+                <a href="#areas" class="block py-2 text-gray-600 font-medium">Areas</a>
+                <a href="#contact" class="block py-2 text-primary-600 font-semibold">Get Quote</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center pt-20 overflow-hidden">
+        <!-- Background -->
+        <div class="absolute inset-0 bg-gradient-to-br from-primary-950 via-primary-900 to-primary-800 hero-pattern"></div>
+
+        <!-- Decorative Elements -->
+        <div class="absolute top-20 right-10 w-72 h-72 bg-accent-500/20 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-20 left-10 w-96 h-96 bg-primary-500/20 rounded-full blur-3xl"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+            <div class="grid lg:grid-cols-2 gap-4 items-center">
+                <div class="text-center lg:text-left fade-in">
+                    <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full px-4 py-2 mb-4">
+                        <i data-lucide="map-pin" class="w-4 h-4 text-accent-400"></i>
+                        <span class="text-white/90 text-sm font-medium">Serving Nairobi & Surrounding Areas</span>
+                    </div>
+
+                    <h1 class="font-display text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-4">
+                        Professional Cleaning & <span class="text-accent-400">Fumigation</span> Services
+                    </h1>
+
+                    <p class="text-lg md:text-xl text-white/80 mb-5 leading-relaxed">
+                        Expert cleaning solutions for your home and business. We specialize in:
+                    </p>
+
+                    <div class="flex flex-wrap gap-3 mb-4 justify-center lg:justify-start">
+                        <span class="bg-white/10 backdrop-blur-sm text-white px-4 py-2 rounded-full text-sm font-medium border border-white/20">Sofa Cleaning</span>
+                        <span class="bg-white/10 backdrop-blur-sm text-white px-4 py-2 rounded-full text-sm font-medium border border-white/20">Mattress Cleaning</span>
+                        <span class="bg-white/10 backdrop-blur-sm text-white px-4 py-2 rounded-full text-sm font-medium border border-white/20">Carpet Cleaning</span>
+                        <span class="bg-white/10 backdrop-blur-sm text-white px-4 py-2 rounded-full text-sm font-medium border border-white/20">Car Interior</span>
+                        <span class="bg-white/10 backdrop-blur-sm text-white px-4 py-2 rounded-full text-sm font-medium border border-white/20">Post-Construction</span>
+                        <span class="bg-white/10 backdrop-blur-sm text-white px-4 py-2 rounded-full text-sm font-medium border border-white/20">Fumigation</span>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                        <a href="tel:+254712345678" class="btn-primary text-white px-8 py-4 rounded-full font-semibold text-lg flex items-center justify-center gap-2">
+                            <i data-lucide="phone" class="w-5 h-5"></i>
+                            Call Now
+                        </a>
+                        <a href="https://wa.me/254712345678" class="btn-whatsapp text-white px-8 py-4 rounded-full font-semibold text-lg flex items-center justify-center gap-2">
+                            <i data-lucide="message-circle" class="w-5 h-5"></i>
+                            Chat on WhatsApp
+                        </a>
+                    </div>
+
+                    <div class="mt-10 flex items-center gap-4 justify-center lg:justify-start text-white/70 text-sm">
+                        <div class="flex items-center gap-2">
+                            <i data-lucide="check-circle" class="w-5 h-5 text-accent-400"></i>
+                            <span>Same-Day Service</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <i data-lucide="check-circle" class="w-5 h-5 text-accent-400"></i>
+                            <span>Eco-Friendly</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <i data-lucide="check-circle" class="w-5 h-5 text-accent-400"></i>
+                            <span>Affordable Rates</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hidden lg:block relative">
+                    <div class="relative floating">
+                        <div class="absolute inset-0 bg-gradient-to-br from-accent-400/30 to-primary-600/30 rounded-3xl transform rotate-6"></div>
+                        <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=800&q=80" 
+                             alt="Professional Cleaning Service" 
+                             class="relative rounded-3xl shadow-2xl w-full object-cover h-[350px]">
+
+                        <!-- Floating Badge -->
+                        <div class="absolute -bottom-4 -left-4 bg-white rounded-2xl shadow-xl p-4 flex items-center gap-3">
+                            <div class="w-12 h-12 bg-accent-100 rounded-full flex items-center justify-center">
+                                <i data-lucide="star" class="w-6 h-6 text-accent-600 fill-accent-600"></i>
+                            </div>
+                            <div>
+                                <p class="font-bold text-gray-900">500+</p>
+                                <p class="text-sm text-gray-600">Happy Clients</p>
+                            </div>
+                        </div>
+
+                        <!-- Floating Badge 2 -->
+                        <div class="absolute -top-4 -right-4 bg-white rounded-2xl shadow-xl p-4 flex items-center gap-3">
+                            <div class="w-12 h-12 bg-primary-100 rounded-full flex items-center justify-center">
+                                <i data-lucide="shield-check" class="w-6 h-6 text-primary-600"></i>
+                            </div>
+                            <div>
+                                <p class="font-bold text-gray-900">100%</p>
+                                <p class="text-sm text-gray-600">Satisfaction</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section id="why-us" class="py-8 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-4 fade-in">
+                <span class="text-accent-600 font-semibold text-sm uppercase tracking-wider">Our Advantages</span>
+                <h2 class="font-display text-3xl md:text-4xl font-bold text-gray-900 mt-2">Why Choose Gemrica?</h2>
+                <p class="text-gray-600 mt-2 max-w-2xl mx-auto">We combine expertise, modern equipment, and eco-friendly solutions to deliver exceptional cleaning services every time.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4">
+                <!-- Card 1 -->
+                <div class="bg-white rounded-2xl p-4 shadow-sm card-hover fade-in">
+                    <div class="w-14 h-14 bg-primary-100 rounded-2xl flex items-center justify-center mb-4">
+                        <i data-lucide="wallet" class="w-7 h-7 text-primary-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Affordable Pricing</h3>
+                    <p class="text-gray-600">Competitive rates without compromising on quality. Get premium cleaning services at prices that fit your budget.</p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-white rounded-2xl p-4 shadow-sm card-hover fade-in" style="transition-delay: 100ms;">
+                    <div class="w-14 h-14 bg-accent-100 rounded-2xl flex items-center justify-center mb-4">
+                        <i data-lucide="leaf" class="w-7 h-7 text-accent-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Eco-Friendly Detergents</h3>
+                    <p class="text-gray-600">Safe for your family, pets, and the environment. We use biodegradable, non-toxic cleaning products.</p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-white rounded-2xl p-4 shadow-sm card-hover fade-in" style="transition-delay: 200ms;">
+                    <div class="w-14 h-14 bg-primary-100 rounded-2xl flex items-center justify-center mb-4">
+                        <i data-lucide="cpu" class="w-7 h-7 text-primary-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Modern Equipment</h3>
+                    <p class="text-gray-600">State-of-the-art cleaning machines and tools for deep, effective cleaning that removes even the toughest stains.</p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="bg-white rounded-2xl p-4 shadow-sm card-hover fade-in" style="transition-delay: 300ms;">
+                    <div class="w-14 h-14 bg-accent-100 rounded-2xl flex items-center justify-center mb-4">
+                        <i data-lucide="truck" class="w-7 h-7 text-accent-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Mobile Across Nairobi</h3>
+                    <p class="text-gray-600">We come to you! Fully mobile service covering all areas of Nairobi and surrounding regions.</p>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="bg-white rounded-2xl p-4 shadow-sm card-hover fade-in" style="transition-delay: 400ms;">
+                    <div class="w-14 h-14 bg-primary-100 rounded-2xl flex items-center justify-center mb-4">
+                        <i data-lucide="clock" class="w-7 h-7 text-primary-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Same-Day Service</h3>
+                    <p class="text-gray-600">Need urgent cleaning? We offer same-day service to handle your cleaning emergencies promptly.</p>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="bg-white rounded-2xl p-4 shadow-sm card-hover fade-in" style="transition-delay: 500ms;">
+                    <div class="w-14 h-14 bg-accent-100 rounded-2xl flex items-center justify-center mb-4">
+                        <i data-lucide="users" class="w-7 h-7 text-accent-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Trained Professionals</h3>
+                    <p class="text-gray-600">Our team is thoroughly trained, background-checked, and committed to delivering excellent results.</p>
+                </div>
+
+                <!-- Card 7 -->
+                <div class="bg-white rounded-2xl p-4 shadow-sm card-hover fade-in" style="transition-delay: 600ms;">
+                    <div class="w-14 h-14 bg-primary-100 rounded-2xl flex items-center justify-center mb-4">
+                        <i data-lucide="shield" class="w-7 h-7 text-primary-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Fully Insured</h3>
+                    <p class="text-gray-600">Peace of mind with our comprehensive insurance coverage for all cleaning services provided.</p>
+                </div>
+
+                <!-- Card 8 -->
+                <div class="bg-white rounded-2xl p-4 shadow-sm card-hover fade-in" style="transition-delay: 700ms;">
+                    <div class="w-14 h-14 bg-accent-100 rounded-2xl flex items-center justify-center mb-4">
+                        <i data-lucide="award" class="w-7 h-7 text-accent-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Quality Guarantee</h3>
+                    <p class="text-gray-600">Not satisfied? We'll re-clean for free. Your satisfaction is our top priority.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Grid Section -->
+    <section id="services" class="py-8 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-4 fade-in">
+                <span class="text-accent-600 font-semibold text-sm uppercase tracking-wider">What We Offer</span>
+                <h2 class="font-display text-3xl md:text-4xl font-bold text-gray-900 mt-2">Our Services</h2>
+                <p class="text-gray-600 mt-2 max-w-2xl mx-auto">Comprehensive cleaning solutions tailored to your specific needs, delivered with professionalism and care.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+                <!-- Service 1: Sofa Cleaning -->
+                <div class="service-card group bg-white rounded-2xl overflow-hidden shadow-lg border border-gray-100 card-hover fade-in">
+                    <div class="relative h-40 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600&q=80" 
+                             alt="Sofa Cleaning" 
+                             class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                        <div class="absolute bottom-4 left-4">
+                            <div class="service-icon w-12 h-12 bg-white rounded-xl flex items-center justify-center shadow-lg">
+                                <i data-lucide="sofa" class="w-6 h-6 text-primary-600"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-xl font-bold text-gray-900 mb-3">Sofa Cleaning</h3>
+                        <p class="text-gray-600 mb-4">Deep cleaning for all upholstery types. Removes stains, odors, allergens, and restores your sofa's original beauty.</p>
+                        <ul class="space-y-2 text-sm text-gray-600">
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="check" class="w-4 h-4 text-accent-500"></i>
+                                Steam cleaning
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="check" class="w-4 h-4 text-accent-500"></i>
+                                Stain removal
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="check" class="w-4 h-4 text-accent-500"></i>
+                                Fabric protection
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Service 2: Mattress Cleaning -->
+                <div class="service-card group bg-white rounded-2xl overflow-hidden shadow-lg border border-gray-100 card-hover fade-in" style="transition-delay: 100ms;">
+                    <div class="relative h-40 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=600&q=80" 
+                             alt="Mattress Cleaning" 
+                             class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                        <div class="absolute bottom-4 left-4">
+                            <div class="service-icon w-12 h-12 bg-white rounded-xl flex items-center justify-center shadow-lg">
+                                <i data-lucide="bed" class="w-6 h-6 text-primary-600"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-xl font-bold text-gray-900 mb-3">Mattress Cleaning</h3>
+                        <p class="text-gray-600 mb-4">Eliminate dust mites, bed bugs, and allergens. Sleep better with our thorough mattress sanitization service.</p>
+                        <ul class="space-y-2 text-sm text-gray-600">
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="check" class="w-4 h-4 text-accent-500"></i>
+                                UV sanitization
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="check" class="w-4 h-4 text-accent-500"></i>
+                                Dust mite removal
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="check" class="w-4 h-4 text-accent-500"></i>
+                                Deodorizing
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Service 3: Carpet Cleaning -->
+                <div class="service-card group bg-white rounded-2xl overflow-hidden shadow-lg border border-gray-100 card-hover fade-in" style="transition-delay: 200ms;">
+                    <div class="relative h-40 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1558317374-067fb5f30001?w=600&q=80" 
+                             alt="Carpet Cleaning" 
+                             class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                        <div class="absolute bottom-4 left-4">
+                            <div class="service-icon w-12 h-12 bg-white rounded-xl flex items-center justify-center shadow-lg">
+                                <i data-lucide="grid-3x3" class="w-6 h-6 text-primary-600"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-xl font-bold text-gray-900 mb-3">Carpet Cleaning</h3>
+                        <p class="text-gray-600 mb-4">Professional carpet cleaning that removes deep-seated dirt, stains, and odors. Suitable for all carpet types.</p>
+                        <ul class="space-y-2 text-sm text-gray-600">
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="check" class="w-4 h-4 text-accent-500"></i>
+                                Hot water extraction
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="check" class="w-4 h-4 text-accent-500"></i>
+                                Quick drying
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="check" class="w-4 h-4 text-accent-500"></i>
+                                Color restoration
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Service 4: Car Interior Cleaning -->
+                <div class="service-card group bg-white rounded-2xl overflow-hidden shadow-lg border border-gray-100 card-hover fade-in" style="transition-delay: 300ms;">
+                    <div class="relative h-40 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1601362840469-51e4d8d58785?w=600&q=80" 
+                             alt="Car Interior Cleaning" 
+                             class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                        <div class="absolute bottom-4 left-4">
+                            <div class="service-icon w-12 h-12 bg-white rounded-xl flex items-center justify-center shadow-lg">
+                                <i data-lucide="car" class="w-6 h-6 text-primary-600"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-xl font-bold text-gray-900 mb-3">Car Interior Cleaning</h3>
+                        <p class="text-gray-600 mb-4">Complete interior detailing for your vehicle. Seats, carpets, dashboard, and more - we clean it all.</p>
+                        <ul class="space-y-2 text-sm text-gray-600">
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="check" class="w-4 h-4 text-accent-500"></i>
+                                Seat shampooing
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="check" class="w-4 h-4 text-accent-500"></i>
+                                Dashboard cleaning
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="check" class="w-4 h-4 text-accent-500"></i>
+                                Odor elimination
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Service 5: Post-Construction Cleaning -->
+                <div class="service-card group bg-white rounded-2xl overflow-hidden shadow-lg border border-gray-100 card-hover fade-in" style="transition-delay: 400ms;">
+                    <div class="relative h-40 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=600&q=80" 
+                             alt="Post-Construction Cleaning" 
+                             class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                        <div class="absolute bottom-4 left-4">
+                            <div class="service-icon w-12 h-12 bg-white rounded-xl flex items-center justify-center shadow-lg">
+                                <i data-lucide="building-2" class="w-6 h-6 text-primary-600"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-xl font-bold text-gray-900 mb-3">Post-Construction Cleaning</h3>
+                        <p class="text-gray-600 mb-4">Thorough cleanup after renovations or construction. Remove dust, debris, and make your space move-in ready.</p>
+                        <ul class="space-y-2 text-sm text-gray-600">
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="check" class="w-4 h-4 text-accent-500"></i>
+                                Debris removal
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="check" class="w-4 h-4 text-accent-500"></i>
+                                Dust elimination
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="check" class="w-4 h-4 text-accent-500"></i>
+                                Window cleaning
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Service 6: Fumigation -->
+                <div class="service-card group bg-white rounded-2xl overflow-hidden shadow-lg border border-gray-100 card-hover fade-in" style="transition-delay: 500ms;">
+                    <div class="relative h-40 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?w=600&q=80" 
+                             alt="Fumigation Services" 
+                             class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                        <div class="absolute bottom-4 left-4">
+                            <div class="service-icon w-12 h-12 bg-white rounded-xl flex items-center justify-center shadow-lg">
+                                <i data-lucide="spray-can" class="w-6 h-6 text-primary-600"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-xl font-bold text-gray-900 mb-3">Fumigation</h3>
+                        <p class="text-gray-600 mb-4">Effective pest control solutions for homes and businesses. Safe, certified fumigation services.</p>
+                        <ul class="space-y-2 text-sm text-gray-600">
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="check" class="w-4 h-4 text-accent-500"></i>
+                                Certified chemicals
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="check" class="w-4 h-4 text-accent-500"></i>
+                                All pest types
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="check" class="w-4 h-4 text-accent-500"></i>
+                                Preventive treatment
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="py-8 bg-gradient-to-br from-primary-950 to-primary-900 text-white relative overflow-hidden">
+        <div class="absolute inset-0 hero-pattern opacity-20"></div>
+        <div class="absolute top-0 right-0 w-96 h-96 bg-accent-500/10 rounded-full blur-3xl"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-4 items-center">
+                <div class="fade-in">
+                    <span class="text-accent-400 font-semibold text-sm uppercase tracking-wider">Health & Hygiene</span>
+                    <h2 class="font-display text-3xl md:text-4xl font-bold mt-2 mb-4">Why Regular Cleaning Matters</h2>
+                    <p class="text-white/80 text-lg mb-5">Regular professional cleaning isn't just about aesthetics—it's essential for your health, well-being, and the longevity of your belongings.</p>
+
+                    <div class="space-y-2">
+                        <div class="flex gap-4">
+                            <div class="w-12 h-12 bg-white/10 rounded-xl flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="heart-pulse" class="w-6 h-6 text-accent-400"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg mb-1">Improved Health</h4>
+                                <p class="text-white/70">Eliminate allergens, dust mites, and bacteria that can cause respiratory issues and allergies.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4">
+                            <div class="w-12 h-12 bg-white/10 rounded-xl flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="home" class="w-6 h-6 text-accent-400"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg mb-1">Extended Furniture Life</h4>
+                                <p class="text-white/70">Regular cleaning prevents fabric degradation and extends the lifespan of your furniture and carpets.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4">
+                            <div class="w-12 h-12 bg-white/10 rounded-xl flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="sparkles" class="w-6 h-6 text-accent-400"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg mb-1">Better Indoor Air Quality</h4>
+                                <p class="text-white/70">Remove pollutants and airborne particles for fresher, cleaner air in your home or office.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4">
+                            <div class="w-12 h-12 bg-white/10 rounded-xl flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="smile" class="w-6 h-6 text-accent-400"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg mb-1">Stress Reduction</h4>
+                                <p class="text-white/70">A clean environment promotes mental well-being and reduces stress levels significantly.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative fade-in">
+                    <div class="relative">
+                        <div class="absolute inset-0 bg-accent-500/20 rounded-3xl transform -rotate-3"></div>
+                        <img src="https://images.unsplash.com/photo-1563453392212-326f5e854473?w=800&q=80" 
+                             alt="Clean Home Environment" 
+                             class="relative rounded-3xl shadow-2xl w-full object-cover h-[320px]">
+                    </div>
+
+                    <!-- Stats Card -->
+                    <div class="absolute -bottom-6 -left-6 bg-white text-gray-900 rounded-2xl shadow-xl p-4 max-w-xs">
+                        <div class="flex items-center gap-4">
+                            <div class="w-14 h-14 bg-accent-100 rounded-full flex items-center justify-center">
+                                <i data-lucide="trending-up" class="w-7 h-7 text-accent-600"></i>
+                            </div>
+                            <div>
+                                <p class="text-3xl font-bold text-primary-900">99%</p>
+                                <p class="text-sm text-gray-600">Bacteria Elimination</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Areas Served Section -->
+    <section id="areas" class="py-8 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-4 fade-in">
+                <span class="text-accent-600 font-semibold text-sm uppercase tracking-wider">Coverage</span>
+                <h2 class="font-display text-3xl md:text-4xl font-bold text-gray-900 mt-2">Areas We Serve</h2>
+                <p class="text-gray-600 mt-2 max-w-2xl mx-auto">We provide mobile cleaning services across Nairobi and surrounding regions. We come to your location!</p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="bg-white rounded-2xl p-4 shadow-sm text-center card-hover fade-in">
+                    <div class="w-16 h-16 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-lucide="map-pin" class="w-8 h-8 text-primary-600"></i>
+                    </div>
+                    <h3 class="font-bold text-gray-900">Nairobi</h3>
+                    <p class="text-sm text-gray-600 mt-1">All suburbs</p>
+                </div>
+
+                <div class="bg-white rounded-2xl p-4 shadow-sm text-center card-hover fade-in" style="transition-delay: 50ms;">
+                    <div class="w-16 h-16 bg-accent-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-lucide="map-pin" class="w-8 h-8 text-accent-600"></i>
+                    </div>
+                    <h3 class="font-bold text-gray-900">Kiambu</h3>
+                    <p class="text-sm text-gray-600 mt-1">Full coverage</p>
+                </div>
+
+                <div class="bg-white rounded-2xl p-4 shadow-sm text-center card-hover fade-in" style="transition-delay: 100ms;">
+                    <div class="w-16 h-16 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-lucide="map-pin" class="w-8 h-8 text-primary-600"></i>
+                    </div>
+                    <h3 class="font-bold text-gray-900">Thika</h3>
+                    <p class="text-sm text-gray-600 mt-1">Full coverage</p>
+                </div>
+
+                <div class="bg-white rounded-2xl p-4 shadow-sm text-center card-hover fade-in" style="transition-delay: 150ms;">
+                    <div class="w-16 h-16 bg-accent-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-lucide="map-pin" class="w-8 h-8 text-accent-600"></i>
+                    </div>
+                    <h3 class="font-bold text-gray-900">Machakos</h3>
+                    <p class="text-sm text-gray-600 mt-1">Full coverage</p>
+                </div>
+
+                <div class="bg-white rounded-2xl p-4 shadow-sm text-center card-hover fade-in" style="transition-delay: 200ms;">
+                    <div class="w-16 h-16 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-lucide="map-pin" class="w-8 h-8 text-primary-600"></i>
+                    </div>
+                    <h3 class="font-bold text-gray-900">Kikuyu</h3>
+                    <p class="text-sm text-gray-600 mt-1">Full coverage</p>
+                </div>
+
+                <div class="bg-white rounded-2xl p-4 shadow-sm text-center card-hover fade-in" style="transition-delay: 250ms;">
+                    <div class="w-16 h-16 bg-accent-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-lucide="map-pin" class="w-8 h-8 text-accent-600"></i>
+                    </div>
+                    <h3 class="font-bold text-gray-900">Athi River</h3>
+                    <p class="text-sm text-gray-600 mt-1">Full coverage</p>
+                </div>
+
+                <div class="bg-white rounded-2xl p-4 shadow-sm text-center card-hover fade-in" style="transition-delay: 300ms;">
+                    <div class="w-16 h-16 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-lucide="map-pin" class="w-8 h-8 text-primary-600"></i>
+                    </div>
+                    <h3 class="font-bold text-gray-900">Ngong</h3>
+                    <p class="text-sm text-gray-600 mt-1">Full coverage</p>
+                </div>
+
+                <div class="bg-white rounded-2xl p-4 shadow-sm text-center card-hover fade-in" style="transition-delay: 350ms;">
+                    <div class="w-16 h-16 bg-accent-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-lucide="map-pin" class="w-8 h-8 text-accent-600"></i>
+                    </div>
+                    <h3 class="font-bold text-gray-900">Kitengela</h3>
+                    <p class="text-sm text-gray-600 mt-1">Full coverage</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="contact" class="py-8 bg-white relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-br from-primary-50 to-accent-50"></div>
+        <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-primary-600 to-accent-500"></div>
+
+        <div class="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="fade-in">
+                <div class="inline-flex items-center gap-2 bg-white rounded-full px-6 py-3 shadow-lg mb-5">
+                    <i data-lucide="phone-call" class="w-5 h-5 text-accent-600"></i>
+                    <span class="font-semibold text-gray-900">24/7 Emergency Service Available</span>
+                </div>
+
+                <h2 class="font-display text-4xl md:text-5xl font-bold text-gray-900 mb-4">Ready for a Cleaner Space?</h2>
+                <p class="text-xl text-gray-600 mb-4 max-w-2xl mx-auto">Get a free quote today! Our team is ready to transform your home or office with professional cleaning services.</p>
+
+                <div class="flex flex-col sm:flex-row gap-4 justify-center mb-4">
+                    <a href="tel:+254712345678" class="btn-primary text-white px-10 py-4 rounded-full font-bold text-lg flex items-center justify-center gap-3 shadow-xl">
+                        <i data-lucide="phone" class="w-6 h-6"></i>
+                        <div class="text-left">
+                            <div class="text-xs font-normal opacity-90">Call Us Now</div>
+                            <div>+254 712 345 678</div>
+                        </div>
+                    </a>
+                    <a href="https://wa.me/254712345678" class="btn-whatsapp text-white px-10 py-4 rounded-full font-bold text-lg flex items-center justify-center gap-3 shadow-xl">
+                        <i data-lucide="message-circle" class="w-6 h-6"></i>
+                        <div class="text-left">
+                            <div class="text-xs font-normal opacity-90">Chat on</div>
+                            <div>WhatsApp</div>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="flex flex-wrap justify-center gap-4 text-gray-600">
+                    <div class="flex items-center gap-2">
+                        <i data-lucide="check-circle" class="w-5 h-5 text-accent-500"></i>
+                        <span>Free Quotes</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <i data-lucide="check-circle" class="w-5 h-5 text-accent-500"></i>
+                        <span>No Hidden Fees</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <i data-lucide="check-circle" class="w-5 h-5 text-accent-500"></i>
+                        <span>Satisfaction Guaranteed</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary-950 text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-4 mb-5">
+                <div class="md:col-span-2">
+                    <div class="flex items-center gap-3 mb-4">
+                        <img src="https://kimi-web-img.moonshot.cn/img/www.shutterstock.com/957176c213efb340b0a2bf642fba7b2f30da79f0.jpg" 
+                             alt="Gemrica Cleaning Services Logo" 
+                             class="h-12 w-auto object-contain">
+                        <span class="font-display text-2xl font-bold">Gemrica</span>
+                    </div>
+                    <p class="text-white/70 mb-4 max-w-md">Professional cleaning and fumigation services in Nairobi and surrounding areas. Quality you can trust, service you can count on.</p>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-white/20 transition-colors">
+                            <i data-lucide="facebook" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-white/20 transition-colors">
+                            <i data-lucide="instagram" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-white/20 transition-colors">
+                            <i data-lucide="twitter" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-lg mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-white/70">
+                        <li><a href="#services" class="hover:text-white transition-colors">Our Services</a></li>
+                        <li><a href="#why-us" class="hover:text-white transition-colors">Why Choose Us</a></li>
+                        <li><a href="#areas" class="hover:text-white transition-colors">Areas Served</a></li>
+                        <li><a href="#contact" class="hover:text-white transition-colors">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-lg mb-4">Contact Info</h4>
+                    <ul class="space-y-2 text-white/70">
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="phone" class="w-5 h-5 mt-0.5 text-accent-400"></i>
+                            <span>+254 712 345 678</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="mail" class="w-5 h-5 mt-0.5 text-accent-400"></i>
+                            <span>info@gemrica.co.ke</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="map-pin" class="w-5 h-5 mt-0.5 text-accent-400"></i>
+                            <span>Nairobi, Kenya</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="clock" class="w-5 h-5 mt-0.5 text-accent-400"></i>
+                            <span>Mon - Sat: 8AM - 6PM</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <centre><p class="text-white/60 text-sm">© 2026 Gemrica Cleaning Services. All rights reserved.</p></centre>
+                <div class="flex gap-4 text-sm text-white/60">
+                    <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+                    <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/254712345678" class="fixed bottom-6 right-6 w-16 h-16 bg-gradient-to-br from-accent-500 to-accent-600 rounded-full shadow-2xl flex items-center justify-center z-50 hover:scale-110 transition-transform">
+        <i data-lucide="message-circle" class="w-8 h-8 text-white"></i>
+    </a>
+
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        // Mobile menu toggle
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    // Close mobile menu if open
+                    document.getElementById('mobile-menu').classList.add('hidden');
+                }
+            });
+        });
+
+        // Fade in animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Navbar background on scroll
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-md');
+            } else {
+                nav.classList.remove('shadow-md');
+            }
+        });
+    </script>
+</body>
+</html>
